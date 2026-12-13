@@ -1,0 +1,6 @@
+submission: 01a26cd1-fa0f-74c3-8ace-1ebd69cc9609
+competition: u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd
+title: Child Support for a Ghost
+commit: fc89bf02e856b3398f48740669c0e4e04bd7a8d5
+kit check: 15 passed, 0 failed
+owner view: checked (blind rounds, counts from round 1 of 3)
